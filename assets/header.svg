@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="220" viewBox="0 0 1000 220">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#000000"/>
+      <stop offset="55%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#00d4ff"/>
+    </linearGradient>
+    <linearGradient id="txt" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="50%" stop-color="#00d4ff"/>
+      <stop offset="100%" stop-color="#ffffff"/>
+      <animate attributeName="x1" values="-1;1" dur="4s" repeatCount="indefinite"/>
+      <animate attributeName="x2" values="0;2" dur="4s" repeatCount="indefinite"/>
+    </linearGradient>
+  </defs>
+  <style>
+    .title { font: 800 64px 'Segoe UI', Ubuntu, Helvetica, Arial, sans-serif; letter-spacing: 2px; }
+    .sub   { font: 500 19px 'Segoe UI', Ubuntu, Helvetica, Arial, sans-serif; fill: #cbd5e1; letter-spacing: 1px; }
+    .fade  { animation: fadeIn 1.2s ease both; }
+    .fade2 { animation: fadeIn 1.2s ease .5s both; }
+    @keyframes fadeIn { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: translateY(0); } }
+  </style>
+
+  <rect width="1000" height="220" fill="url(#bg)"/>
+
+  <!-- moving waves -->
+  <path fill="#00d4ff" fill-opacity="0.18" d="M0 170 Q250 130 500 170 T1000 170 V220 H0Z">
+    <animate attributeName="d" dur="8s" repeatCount="indefinite"
+      values="M0 170 Q250 130 500 170 T1000 170 V220 H0Z;
+              M0 170 Q250 210 500 170 T1000 170 V220 H0Z;
+              M0 170 Q250 130 500 170 T1000 170 V220 H0Z"/>
+  </path>
+  <path fill="#0d1117" d="M0 190 Q250 215 500 190 T1000 190 V220 H0Z">
+    <animate attributeName="d" dur="6s" repeatCount="indefinite"
+      values="M0 190 Q250 215 500 190 T1000 190 V220 H0Z;
+              M0 190 Q250 165 500 190 T1000 190 V220 H0Z;
+              M0 190 Q250 215 500 190 T1000 190 V220 H0Z"/>
+  </path>
+
+  <text x="500" y="95" text-anchor="middle" class="title fade" fill="url(#txt)">Aravinth M</text>
+  <text x="500" y="135" text-anchor="middle" class="sub fade2">AI &amp; ML Student  •  Full-Stack Builder  •  Chennai</text>
+</svg>
